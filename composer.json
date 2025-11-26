@@ -1,5 +1,5 @@
 {
-    "name": "qiniu/php-sdk",
+    "name": "qiniu-cloud/php-sdk",
     "type": "library",
     "description": "Qiniu Resource (Cloud) Storage SDK for PHP",
     "keywords": [
